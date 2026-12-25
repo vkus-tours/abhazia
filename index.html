@@ -1,0 +1,2163 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="description" content="Золотое кольцо Абхазии — Гагра, Бзыбское ущелье, Голубое озеро, Юпшарский каньон, озеро Рица и Новый Афон за один день на Mercedes-Benz.">
+<title>Вкус путешествий — Золотое кольцо Абхазии</title>
+<style>
+:root{
+  --ink:#14221c;
+  --muted:#5a6b63;
+  --forest:#1d4235;
+  --forest-deep:#122b22;
+  --forest-soft:#e7f0eb;
+  --cream:#f7f5ef;
+  --cream-dark:#edeae0;
+  --gold:#c8984c;
+  --gold-light:#f1dbb2;
+  --gold-soft:#fbf4e6;
+  --white:#ffffff;
+  --line:#e2e0d5;
+  --shadow-sm:0 4px 16px rgba(20,34,28,.06);
+  --shadow-md:0 12px 34px rgba(20,34,28,.10);
+  --shadow-lg:0 22px 54px rgba(18,43,34,.16);
+  --radius:18px;
+  --serif:Georgia,"Times New Roman",serif;
+  --sans:system-ui,-apple-system,"Segoe UI",Roboto,"Helvetica Neue",Arial,sans-serif;
+}
+
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-font-smoothing:antialiased}
+body{
+  margin:0;
+  background:var(--cream);
+  color:var(--ink);
+  font:16px/1.65 var(--sans);
+  overflow-x:hidden;
+}
+img{max-width:100%;display:block}
+a{color:inherit}
+button,input,select,textarea{font:inherit;color:inherit}
+
+.wrap{width:min(1160px,92%);margin:0 auto}
+
+/* Header & Nav */
+.site-header{
+  position:sticky;
+  top:0;
+  z-index:100;
+  background:rgba(247,245,239,.92);
+  backdrop-filter:blur(12px);
+  -webkit-backdrop-filter:blur(12px);
+  border-bottom:1px solid rgba(226,224,213,.85);
+  transition:box-shadow .25s ease,background .25s ease;
+}
+.site-header.scrolled{
+  background:rgba(255,255,255,.96);
+  box-shadow:var(--shadow-sm);
+}
+.header-inner{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:16px;
+  padding:12px 0;
+}
+.brand{
+  display:flex;
+  align-items:center;
+  gap:11px;
+  text-decoration:none;
+  flex-shrink:0;
+}
+.brand-mark{
+  width:36px;
+  height:36px;
+  border-radius:10px;
+  background:var(--forest);
+  color:var(--gold-light);
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+}
+.brand-text{
+  font-weight:800;
+  font-size:15px;
+  letter-spacing:.08em;
+  color:var(--forest);
+  line-height:1.15;
+}
+.brand-text small{
+  display:block;
+  font-size:10px;
+  letter-spacing:.14em;
+  color:var(--muted);
+  font-weight:600;
+  margin-top:2px;
+}
+
+.desktop-nav{
+  display:flex;
+  align-items:center;
+  gap:20px;
+}
+.desktop-nav a{
+  text-decoration:none;
+  font-size:14px;
+  font-weight:600;
+  color:#34473f;
+  white-space:nowrap;
+  position:relative;
+  padding:4px 0;
+  transition:color .2s ease;
+}
+.desktop-nav a::after{
+  content:"";
+  position:absolute;
+  left:0;
+  bottom:0;
+  width:0;
+  height:2px;
+  background:var(--gold);
+  transition:width .2s ease;
+}
+.desktop-nav a:hover,
+.desktop-nav a.active{
+  color:var(--forest);
+}
+.desktop-nav a:hover::after,
+.desktop-nav a.active::after{
+  width:100%;
+}
+
+.header-cta{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:6px;
+  padding:9px 18px;
+  border-radius:99px;
+  background:var(--forest);
+  color:var(--white);
+  font-size:13.5px;
+  font-weight:700;
+  text-decoration:none;
+  white-space:nowrap;
+  transition:transform .18s ease,background .2s ease;
+}
+.header-cta:hover{background:var(--forest-deep);transform:translateY(-1px)}
+
+.burger{
+  display:none;
+  width:42px;
+  height:42px;
+  border:1px solid var(--line);
+  border-radius:10px;
+  background:var(--white);
+  color:var(--forest);
+  align-items:center;
+  justify-content:center;
+  cursor:pointer;
+}
+.mobile-menu{
+  display:none;
+  border-top:1px solid var(--line);
+  background:var(--white);
+  padding:14px 0 20px;
+}
+.mobile-menu.open{display:block}
+.mobile-menu a{
+  display:block;
+  padding:11px 4px;
+  text-decoration:none;
+  font-weight:600;
+  color:var(--forest);
+  border-bottom:1px solid #f0eee7;
+}
+.mobile-menu a:last-child{border-bottom:none}
+.mobile-menu .mobile-cta{
+  margin-top:12px;
+  text-align:center;
+  background:var(--forest);
+  color:var(--white);
+  border-radius:99px;
+  padding:12px 18px;
+  border-bottom:none;
+}
+
+/* Hero */
+.hero{
+  position:relative;
+  min-height:600px;
+  display:flex;
+  align-items:center;
+  color:var(--white);
+  overflow:hidden;
+  padding:82px 0 76px;
+  background:var(--forest-deep);
+}
+.hero-bg{
+  position:absolute;
+  inset:0;
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  object-position:center 46%;
+  transform:scale(1.02);
+}
+.hero-scrim{
+  position:absolute;
+  inset:0;
+  background:
+    linear-gradient(105deg,rgba(12,30,24,.88) 0%,rgba(12,30,24,.64) 48%,rgba(12,30,24,.28) 100%),
+    linear-gradient(to top,rgba(12,30,24,.58) 0%,rgba(12,30,24,0) 40%);
+}
+.hero-content{
+  position:relative;
+  z-index:2;
+  max-width:760px;
+}
+.kicker{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  font-size:12px;
+  text-transform:uppercase;
+  letter-spacing:.18em;
+  color:var(--gold-light);
+  font-weight:700;
+  background:rgba(255,255,255,.10);
+  border:1px solid rgba(241,219,178,.32);
+  padding:6px 14px;
+  border-radius:99px;
+  backdrop-filter:blur(6px);
+}
+.hero h1{
+  font-family:var(--serif);
+  font-size:clamp(38px,6.8vw,74px);
+  line-height:1.03;
+  font-weight:700;
+  margin:20px 0 18px;
+  letter-spacing:-.015em;
+  text-shadow:0 6px 26px rgba(0,0,0,.28);
+}
+.hero-lead{
+  font-size:clamp(17px,2.2vw,21px);
+  line-height:1.55;
+  color:rgba(248,250,246,.93);
+  margin:0;
+  max-width:650px;
+}
+.hero-actions{
+  display:flex;
+  flex-wrap:wrap;
+  gap:12px;
+  margin-top:28px;
+}
+.btn{
+  display:inline-flex;
+  align-items:center;
+  justify-content:center;
+  gap:8px;
+  padding:13px 24px;
+  border-radius:99px;
+  font-weight:750;
+  font-size:15px;
+  text-decoration:none;
+  border:none;
+  cursor:pointer;
+  transition:transform .18s ease,box-shadow .2s ease,background .2s ease;
+}
+.btn:hover{transform:translateY(-2px)}
+.btn-gold{
+  background:var(--gold);
+  color:#17241e;
+  box-shadow:0 10px 24px rgba(200,152,76,.32);
+}
+.btn-gold:hover{background:#d7a85b}
+.btn-outline-light{
+  background:rgba(255,255,255,.12);
+  color:var(--white);
+  border:1px solid rgba(255,255,255,.45);
+  backdrop-filter:blur(6px);
+}
+.btn-outline-light:hover{background:rgba(255,255,255,.22)}
+.btn-forest{
+  background:var(--forest);
+  color:var(--white);
+  box-shadow:var(--shadow-sm);
+}
+.btn-forest:hover{background:var(--forest-deep)}
+.btn-soft{
+  background:var(--forest-soft);
+  color:var(--forest);
+  padding:9px 16px;
+  font-size:13.5px;
+}
+.btn-soft.active{
+  background:var(--forest);
+  color:var(--white);
+}
+
+.hero-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:10px;
+  margin-top:34px;
+  padding-top:24px;
+  border-top:1px solid rgba(255,255,255,.18);
+}
+.pill{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  background:rgba(12,30,24,.46);
+  border:1px solid rgba(255,255,255,.24);
+  border-radius:99px;
+  padding:7px 14px;
+  font-size:13.5px;
+  color:#f4f7f2;
+  backdrop-filter:blur(6px);
+}
+.pill svg{width:15px;height:15px;color:var(--gold-light);flex-shrink:0}
+
+/* Highlights bar */
+.highlights-bar{
+  background:var(--white);
+  border-bottom:1px solid var(--line);
+  padding:28px 0;
+}
+.highlights-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:20px;
+}
+.hl-item{
+  display:flex;
+  align-items:flex-start;
+  gap:13px;
+}
+.hl-icon{
+  width:42px;
+  height:42px;
+  border-radius:12px;
+  background:var(--forest-soft);
+  color:var(--forest);
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+}
+.hl-item strong{
+  display:block;
+  font-size:14.5px;
+  color:var(--ink);
+  line-height:1.3;
+}
+.hl-item span{
+  display:block;
+  font-size:13px;
+  color:var(--muted);
+  margin-top:2px;
+  line-height:1.4;
+}
+
+/* Sections */
+section{padding:76px 0;border-bottom:1px solid var(--line)}
+.section-alt{background:#fbfaf5}
+.eyebrow{
+  color:#9c7031;
+  text-transform:uppercase;
+  letter-spacing:.16em;
+  font-size:12px;
+  font-weight:800;
+}
+h2{
+  font-family:var(--serif);
+  font-size:clamp(30px,4.2vw,46px);
+  line-height:1.12;
+  margin:10px 0 16px;
+  color:var(--forest);
+  font-weight:700;
+}
+h3{
+  margin:0 0 8px;
+  font-size:21px;
+  color:var(--forest);
+  line-height:1.25;
+}
+.lead{
+  font-size:18.5px;
+  line-height:1.6;
+  max-width:780px;
+  color:#3c4d45;
+  margin:0 0 18px;
+}
+.small{font-size:13px;color:var(--muted)}
+
+.note{
+  display:flex;
+  gap:14px;
+  align-items:flex-start;
+  padding:18px 20px;
+  border-left:4px solid var(--gold);
+  background:var(--gold-soft);
+  border-radius:0 14px 14px 0;
+  color:#4f412a;
+  margin-top:24px;
+  font-size:15px;
+}
+.note svg{flex-shrink:0;margin-top:2px;color:#b28033}
+
+/* About & Day Timeline */
+.about-grid{
+  display:grid;
+  grid-template-columns:1.15fr .85fr;
+  gap:32px;
+  align-items:start;
+}
+.timeline-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:26px;
+  box-shadow:var(--shadow-sm);
+}
+.timeline-card h3{margin-bottom:16px}
+.day-list{
+  list-style:none;
+  margin:0;
+  padding:0;
+  position:relative;
+}
+.day-list::before{
+  content:"";
+  position:absolute;
+  left:10px;
+  top:10px;
+  bottom:10px;
+  width:2px;
+  background:var(--cream-dark);
+}
+.day-list li{
+  position:relative;
+  padding-left:30px;
+  margin-bottom:14px;
+  font-size:14.5px;
+  color:#384941;
+}
+.day-list li:last-child{margin-bottom:0}
+.day-list li::before{
+  content:"";
+  position:absolute;
+  left:4px;
+  top:6px;
+  width:14px;
+  height:14px;
+  border-radius:50%;
+  background:var(--white);
+  border:3px solid var(--forest);
+}
+.day-list b{
+  color:var(--forest);
+  display:block;
+  font-size:14px;
+}
+
+/* Route Grid */
+.route-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:22px;
+  margin-top:32px;
+}
+.card{
+  background:var(--white);
+  border-radius:var(--radius);
+  overflow:hidden;
+  border:1px solid rgba(226,224,213,.85);
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  transition:transform .24s ease,box-shadow .24s ease;
+}
+.card:hover{
+  transform:translateY(-4px);
+  box-shadow:var(--shadow-md);
+}
+.photo-wrap{
+  position:relative;
+  aspect-ratio:4/3;
+  overflow:hidden;
+  background:#cfd8d3;
+  cursor:zoom-in;
+}
+.photo-wrap img{
+  width:100%;
+  height:100%;
+  object-fit:cover;
+  transition:transform .45s ease;
+}
+.card:hover .photo-wrap img,
+.feature-panel:hover .photo-wrap img{
+  transform:scale(1.05);
+}
+.step-badge{
+  position:absolute;
+  top:14px;
+  left:14px;
+  background:rgba(18,43,34,.82);
+  color:var(--gold-light);
+  font-size:12px;
+  font-weight:750;
+  padding:5px 11px;
+  border-radius:99px;
+  backdrop-filter:blur(6px);
+  letter-spacing:.04em;
+}
+.zoom-hint{
+  position:absolute;
+  bottom:12px;
+  right:12px;
+  width:34px;
+  height:34px;
+  border-radius:50%;
+  background:rgba(255,255,255,.88);
+  color:var(--forest);
+  display:grid;
+  place-items:center;
+  opacity:0;
+  transform:translateY(4px);
+  transition:opacity .2s ease,transform .2s ease;
+  box-shadow:var(--shadow-sm);
+}
+.photo-wrap:hover .zoom-hint{opacity:1;transform:translateY(0)}
+.card-body{
+  padding:22px;
+  display:flex;
+  flex-direction:column;
+  flex:1;
+}
+.card-body p{
+  margin:0;
+  color:var(--muted);
+  font-size:15px;
+  flex:1;
+}
+.card-meta{
+  display:flex;
+  flex-wrap:wrap;
+  gap:6px;
+  margin-top:14px;
+}
+.tag{
+  display:inline-flex;
+  align-items:center;
+  font-size:12px;
+  font-weight:700;
+  background:var(--forest-soft);
+  color:var(--forest);
+  padding:5px 11px;
+  border-radius:99px;
+}
+.tag-gold{
+  background:var(--gold-soft);
+  color:#8d6223;
+  border:1px solid #ecd6ad;
+}
+
+/* Feature Panels (New Athos highlights) */
+.two-col{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:24px;
+  margin-top:26px;
+}
+.feature-panel{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+  display:flex;
+  flex-direction:column;
+  transition:box-shadow .24s ease;
+}
+.feature-panel:hover{box-shadow:var(--shadow-md)}
+.feature-panel .photo-wrap{aspect-ratio:16/10}
+.feature-body{padding:24px}
+.feature-body p{margin:0;color:var(--muted);font-size:15px}
+
+/* Tastes */
+.taste-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:28px;
+}
+.taste-card{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:26px;
+  box-shadow:var(--shadow-sm);
+}
+.taste-icon{
+  width:48px;
+  height:48px;
+  border-radius:14px;
+  background:var(--gold-soft);
+  color:#9c7031;
+  display:grid;
+  place-items:center;
+  margin-bottom:16px;
+  font-size:22px;
+}
+.taste-card p{margin:0;color:var(--muted);font-size:15px}
+
+/* Optional cards */
+.optional-footer{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  flex-wrap:wrap;
+  margin-top:18px;
+  padding-top:16px;
+  border-top:1px solid #efede6;
+}
+
+/* Pricing & Calculator */
+.pricing-layout{
+  display:grid;
+  grid-template-columns:1.05fr .95fr;
+  gap:26px;
+  margin-top:28px;
+  align-items:start;
+}
+.price-table-wrap{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  overflow:hidden;
+  box-shadow:var(--shadow-sm);
+}
+table{width:100%;border-collapse:collapse}
+th,td{text-align:left;padding:15px 18px;border-bottom:1px solid #eeece4;font-size:15px}
+tr:last-child td{border-bottom:none}
+th{background:var(--forest-soft);color:var(--forest);font-size:13.5px;text-transform:uppercase;letter-spacing:.06em}
+td.price-cell{font-weight:800;color:var(--forest);white-space:nowrap;text-align:right}
+th.price-col{text-align:right}
+
+.calc-card{
+  background:var(--white);
+  border:2px solid var(--forest);
+  border-radius:var(--radius);
+  padding:26px;
+  box-shadow:var(--shadow-md);
+}
+.calc-card h3{
+  display:flex;
+  align-items:center;
+  gap:8px;
+  margin-bottom:6px;
+}
+.calc-sub{
+  font-size:13.5px;
+  color:var(--muted);
+  margin:0 0 18px;
+}
+.counter-row{
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+  padding:11px 0;
+  border-bottom:1px solid #efede6;
+}
+.counter-info strong{display:block;font-size:14.5px;color:var(--ink)}
+.counter-info span{font-size:12.5px;color:var(--muted)}
+.stepper{
+  display:inline-flex;
+  align-items:center;
+  border:1px solid var(--line);
+  border-radius:99px;
+  background:var(--cream);
+  overflow:hidden;
+}
+.stepper button{
+  width:34px;
+  height:34px;
+  border:none;
+  background:transparent;
+  color:var(--forest);
+  font-weight:800;
+  font-size:18px;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  transition:background .15s ease;
+}
+.stepper button:hover{background:var(--forest-soft)}
+.stepper span{
+  min-width:28px;
+  text-align:center;
+  font-weight:750;
+  font-size:15px;
+}
+.addons-box{
+  margin-top:16px;
+  padding-top:14px;
+  border-top:1px dashed var(--line);
+}
+.addons-title{
+  font-size:13px;
+  font-weight:750;
+  color:var(--forest);
+  text-transform:uppercase;
+  letter-spacing:.06em;
+  margin-bottom:10px;
+}
+.check-row{
+  display:flex;
+  align-items:flex-start;
+  gap:10px;
+  padding:9px 10px;
+  border-radius:10px;
+  cursor:pointer;
+  transition:background .15s ease;
+  font-size:14px;
+}
+.check-row:hover{background:var(--cream)}
+.check-row input{
+  margin-top:3px;
+  accent-color:var(--forest);
+  width:17px;
+  height:17px;
+  cursor:pointer;
+}
+.check-row small{display:block;color:var(--muted);font-size:12px}
+
+.calc-total-box{
+  margin-top:18px;
+  padding:16px 18px;
+  border-radius:14px;
+  background:var(--forest);
+  color:var(--white);
+}
+.calc-total-row{
+  display:flex;
+  align-items:baseline;
+  justify-content:space-between;
+  gap:12px;
+}
+.calc-total-label{font-size:14px;color:rgba(255,255,255,.85)}
+.calc-total-value{font-size:28px;font-weight:800;color:var(--gold-light);letter-spacing:-.01em}
+.calc-breakdown{
+  font-size:12.5px;
+  color:rgba(255,255,255,.8);
+  margin-top:6px;
+  line-height:1.45;
+}
+.calc-card .btn{width:100%;margin-top:14px}
+
+.included-grid{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:22px;
+  margin-top:26px;
+}
+.list-panel{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:var(--radius);
+  padding:24px;
+}
+.clean-list{
+  list-style:none;
+  margin:12px 0 0;
+  padding:0;
+}
+.clean-list li{
+  display:flex;
+  gap:10px;
+  align-items:flex-start;
+  padding:7px 0;
+  font-size:15px;
+  color:#35473f;
+}
+.list-icon{
+  width:20px;
+  height:20px;
+  border-radius:50%;
+  display:grid;
+  place-items:center;
+  flex-shrink:0;
+  margin-top:2px;
+  font-size:12px;
+  font-weight:800;
+}
+.list-icon.ok{background:var(--forest-soft);color:var(--forest)}
+.list-icon.extra{background:var(--gold-soft);color:#9c7031}
+
+/* FAQ */
+.faq-list{
+  max-width:860px;
+  margin-top:26px;
+  display:grid;
+  gap:12px;
+}
+.faq-item{
+  background:var(--white);
+  border:1px solid var(--line);
+  border-radius:14px;
+  overflow:hidden;
+}
+.faq-q{
+  width:100%;
+  background:none;
+  border:none;
+  text-align:left;
+  padding:18px 20px;
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:14px;
+  font-weight:700;
+  font-size:16px;
+  color:var(--forest);
+  cursor:pointer;
+}
+.faq-q:hover{background:#faf9f4}
+.faq-arrow{
+  flex-shrink:0;
+  width:24px;
+  height:24px;
+  border-radius:50%;
+  background:var(--forest-soft);
+  color:var(--forest);
+  display:grid;
+  place-items:center;
+  transition:transform .25s ease;
+}
+.faq-item.open .faq-arrow{transform:rotate(180deg)}
+.faq-a{
+  max-height:0;
+  overflow:hidden;
+  transition:max-height .28s ease;
+}
+.faq-a-inner{
+  padding:0 20px 18px;
+  color:var(--muted);
+  font-size:15px;
+  line-height:1.6;
+}
+
+/* Reviews (honest mockup) */
+.reviews-grid{
+  display:grid;
+  grid-template-columns:repeat(3,1fr);
+  gap:20px;
+  margin-top:26px;
+}
+.review-placeholder{
+  background:var(--white);
+  border:1.5px dashed #cfcbb9;
+  border-radius:var(--radius);
+  padding:24px;
+}
+.review-placeholder h3{font-size:18px}
+.review-placeholder p{margin:0;color:var(--muted);font-size:14.5px}
+
+/* Booking Section */
+.cta-box{
+  background:linear-gradient(135deg,var(--forest) 0%,var(--forest-deep) 100%);
+  color:var(--white);
+  border-radius:26px;
+  padding:42px;
+  box-shadow:var(--shadow-lg);
+  display:grid;
+  grid-template-columns:.95fr 1.05fr;
+  gap:36px;
+  align-items:start;
+}
+.cta-box h2{color:var(--white);margin-top:10px}
+.cta-box p{color:rgba(244,247,242,.86);margin:0 0 14px}
+.cta-summary-chip{
+  display:inline-flex;
+  align-items:center;
+  gap:8px;
+  padding:10px 16px;
+  border-radius:12px;
+  background:rgba(255,255,255,.1);
+  border:1px solid rgba(241,219,178,.3);
+  color:var(--gold-light);
+  font-size:14px;
+  font-weight:700;
+  margin-top:10px;
+}
+.booking-form{
+  background:var(--white);
+  color:var(--ink);
+  border-radius:20px;
+  padding:26px;
+}
+.form-row{
+  display:grid;
+  grid-template-columns:1fr 1fr;
+  gap:14px;
+  margin-bottom:14px;
+}
+.field{margin-bottom:14px}
+.form-row .field{margin-bottom:0}
+.field label{
+  display:block;
+  font-size:13px;
+  font-weight:700;
+  color:var(--forest);
+  margin-bottom:5px;
+}
+.field input,
+.field textarea{
+  width:100%;
+  padding:11px 14px;
+  border:1px solid var(--line);
+  border-radius:12px;
+  background:var(--cream);
+  font-size:14.5px;
+  transition:border-color .18s ease,background .18s ease;
+}
+.field input:focus,
+.field textarea:focus{
+  outline:none;
+  border-color:var(--forest);
+  background:var(--white);
+}
+.field textarea{min-height:76px;resize:vertical}
+.booking-form .btn{width:100%;margin-top:4px}
+.form-note{font-size:12px;color:var(--muted);margin-top:10px;text-align:center}
+
+/* Footer */
+footer{
+  background:var(--forest-deep);
+  color:rgba(235,240,236,.78);
+  padding:40px 0;
+  font-size:13.5px;
+}
+.footer-inner{
+  display:flex;
+  justify-content:space-between;
+  align-items:flex-start;
+  gap:24px;
+  flex-wrap:wrap;
+}
+.footer-brand{
+  font-weight:800;
+  letter-spacing:.08em;
+  color:var(--white);
+  font-size:15px;
+}
+.footer-links{
+  display:flex;
+  flex-wrap:wrap;
+  gap:16px;
+}
+.footer-links a{text-decoration:none;color:rgba(241,219,178,.88)}
+.footer-links a:hover{text-decoration:underline}
+
+/* Lightbox Modal & Booking Modal */
+.modal-backdrop{
+  position:fixed;
+  inset:0;
+  z-index:200;
+  background:rgba(10,20,16,.84);
+  backdrop-filter:blur(6px);
+  display:none;
+  align-items:center;
+  justify-content:center;
+  padding:20px;
+}
+.modal-backdrop.open{display:flex}
+.lightbox-content{
+  position:relative;
+  max-width:960px;
+  width:100%;
+  background:var(--forest-deep);
+  border-radius:18px;
+  overflow:hidden;
+  box-shadow:0 24px 60px rgba(0,0,0,.45);
+}
+.lightbox-img{
+  width:100%;
+  max-height:72vh;
+  object-fit:contain;
+  background:#0d1a15;
+}
+.lightbox-caption{
+  padding:14px 20px;
+  color:var(--white);
+  display:flex;
+  align-items:center;
+  justify-content:space-between;
+  gap:12px;
+}
+.lightbox-caption strong{font-size:16px;color:var(--gold-light)}
+.lightbox-caption span{font-size:13.5px;color:rgba(255,255,255,.78)}
+.modal-close{
+  position:absolute;
+  top:12px;
+  right:12px;
+  width:38px;
+  height:38px;
+  border-radius:50%;
+  border:none;
+  background:rgba(18,43,34,.8);
+  color:var(--white);
+  font-size:22px;
+  line-height:1;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+}
+.modal-close:hover{background:rgba(18,43,34,1)}
+.lb-nav{
+  position:absolute;
+  top:42%;
+  transform:translateY(-50%);
+  width:42px;
+  height:42px;
+  border-radius:50%;
+  border:none;
+  background:rgba(18,43,34,.75);
+  color:var(--white);
+  font-size:22px;
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+}
+.lb-prev{left:12px}
+.lb-next{right:12px}
+.lb-nav:hover{background:rgba(18,43,34,.98)}
+
+.confirm-box{
+  position:relative;
+  max-width:520px;
+  width:100%;
+  background:var(--white);
+  border-radius:20px;
+  padding:28px;
+  box-shadow:var(--shadow-lg);
+}
+.confirm-box h3{font-family:var(--serif);font-size:25px;margin-bottom:8px}
+.summary-pre{
+  background:var(--cream);
+  border:1px solid var(--line);
+  border-radius:12px;
+  padding:14px;
+  font-size:13.5px;
+  white-space:pre-wrap;
+  line-height:1.55;
+  color:var(--ink);
+  margin:14px 0 18px;
+  max-height:240px;
+  overflow:auto;
+}
+.confirm-actions{display:flex;gap:10px;flex-wrap:wrap}
+.btn-wa{background:#25a25a;color:#fff}
+.btn-wa:hover{background:#1f8a4c}
+.btn-tg{background:#229ed9;color:#fff}
+.btn-tg:hover{background:#1b86ba}
+.btn-max{background:#6b4ce6;color:#fff}
+.btn-max:hover{background:#573ac7}
+.contact-pills{display:flex;flex-wrap:wrap;gap:9px;margin-top:20px}
+.contact-pill{
+  display:inline-flex;
+  align-items:center;
+  gap:7px;
+  padding:9px 14px;
+  border-radius:12px;
+  background:rgba(255,255,255,.11);
+  border:1px solid rgba(255,255,255,.22);
+  color:#fff;
+  text-decoration:none;
+  font-size:13.5px;
+  font-weight:650;
+  transition:background .18s ease,transform .18s ease;
+}
+.contact-pill:hover{background:rgba(255,255,255,.22);transform:translateY(-1px)}
+.contact-pill.wa{border-color:rgba(116,232,163,.45)}
+.contact-pill.tg{border-color:rgba(122,209,247,.45)}
+.contact-pill.mx{border-color:rgba(187,168,255,.45)}
+
+/* Back to top */
+.to-top{
+  position:fixed;
+  right:20px;
+  bottom:20px;
+  width:44px;
+  height:44px;
+  border-radius:50%;
+  border:none;
+  background:var(--forest);
+  color:var(--gold-light);
+  box-shadow:var(--shadow-md);
+  cursor:pointer;
+  display:grid;
+  place-items:center;
+  opacity:0;
+  pointer-events:none;
+  transform:translateY(10px);
+  transition:opacity .22s ease,transform .22s ease;
+  z-index:90;
+}
+.to-top.show{opacity:1;pointer-events:auto;transform:translateY(0)}
+
+/* Toast */
+.toast{
+  position:fixed;
+  bottom:24px;
+  left:50%;
+  transform:translateX(-50%) translateY(16px);
+  background:var(--forest-deep);
+  color:var(--white);
+  padding:11px 20px;
+  border-radius:99px;
+  font-size:14px;
+  font-weight:600;
+  box-shadow:var(--shadow-md);
+  opacity:0;
+  pointer-events:none;
+  transition:opacity .22s ease,transform .22s ease;
+  z-index:300;
+}
+.toast.show{opacity:1;transform:translateX(-50%) translateY(0)}
+
+/* Responsive */
+@media(max-width:1024px){
+  .desktop-nav,.header-cta{display:none}
+  .burger{display:inline-flex}
+  .highlights-grid{grid-template-columns:repeat(2,1fr)}
+  .route-grid{grid-template-columns:repeat(2,1fr)}
+  .about-grid,.pricing-layout,.cta-box{grid-template-columns:1fr}
+}
+@media(max-width:720px){
+  section{padding:54px 0}
+  .hero{min-height:520px;padding:64px 0 58px}
+  .highlights-grid,.route-grid,.two-col,.taste-grid,.included-grid,.reviews-grid,.form-row{grid-template-columns:1fr}
+  .cta-box{padding:26px}
+  .booking-form{padding:20px}
+  th,td{padding:12px 13px;font-size:14px}
+  .calc-total-value{font-size:24px}
+}
+
+  /* Unified Vkus Puteshestviy catalog bar */
+  .vp-catalog-bar{
+    background:#122b22;
+    color:#f1dbb2;
+    font-size:12px;
+    letter-spacing:.03em;
+    border-bottom:1px solid rgba(200,152,76,.28);
+  }
+  .vp-catalog-bar a{
+    color:#f1dbb2;
+    text-decoration:none;
+    display:inline-flex;
+    align-items:center;
+    gap:6px;
+    font-weight:600;
+    transition:color .2s;
+  }
+  .vp-catalog-bar a:hover{color:#ffffff;}
+  .vp-catalog-inner{
+    max-width:1180px;
+    margin:0 auto;
+    padding:7px 20px;
+    display:flex;
+    align-items:center;
+    justify-content:space-between;
+    gap:12px;
+  }
+  .vp-catalog-inner span{
+    color:rgba(247,245,239,.72);
+    font-size:11.5px;
+    white-space:nowrap;
+  }
+  @media(max-width:520px){
+    .vp-catalog-inner span{display:none;}
+    .vp-catalog-inner{padding:6px 14px;}
+  }
+
+</style>
+  <meta name="theme-color" content="#122b22">
+  <link rel="canonical" href="https://vkus-tours.github.io/abhazia/">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_RU">
+  <meta property="og:site_name" content="Вкус путешествий">
+  <meta property="og:title" content="Вкус путешествий — Золотое кольцо Абхазии">
+  <meta property="og:description" content="Золотое кольцо Абхазии — Гагра, Бзыбское ущелье, Голубое озеро, Юпшарский каньон, озеро Рица и Новый Афон за один день на Mercedes-Benz.">
+  <meta property="og:url" content="https://vkus-tours.github.io/abhazia/">
+  <meta property="og:image" content="https://vkus-tours.github.io/abhazia/images/hero-ritsa.jpg">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="Вкус путешествий — Золотое кольцо Абхазии">
+  <meta name="twitter:description" content="Золотое кольцо Абхазии — Гагра, Бзыбское ущелье, Голубое озеро, Юпшарский каньон, озеро Рица и Новый Афон за один день на Mercedes-Benz.">
+  <meta name="twitter:image" content="https://vkus-tours.github.io/abhazia/images/hero-ritsa.jpg">
+</head>
+<body>
+<div class="vp-catalog-bar"><div class="vp-catalog-inner"><a href="https://vkus-tours.github.io/">← Все экскурсии «Вкус путешествий»</a><span>Прямое бронирование · +7 962 885-42-06</span></div></div>
+
+
+<header class="site-header" id="siteHeader">
+  <div class="wrap header-inner">
+    <a href="#top" class="brand" aria-label="Вкус путешествий — наверх">
+      <span class="brand-mark" aria-hidden="true">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m8 3 4 8 5-5 5 15H2L8 3z"/></svg>
+      </span>
+      <span class="brand-text">ВКУС ПУТЕШЕСТВИЙ<small>ПУТЕШЕСТВИЯ, КОТОРЫЕ ЗАПОМИНАЮТСЯ</small></span>
+    </a>
+
+    <nav class="desktop-nav" aria-label="Основная навигация">
+      <a href="#about">Об экскурсии</a>
+      <a href="#route">Маршрут</a>
+      <a href="#tastes">Вкус Абхазии</a>
+      <a href="#optional">По желанию</a>
+      <a href="#prices">Стоимость</a>
+      <a href="#faq">Вопросы</a>
+    </nav>
+
+    <a href="#booking" class="header-cta">Забронировать</a>
+
+    <button class="burger" id="burgerBtn" type="button" aria-label="Открыть меню" aria-expanded="false">
+      <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><line x1="3" y1="6" x2="21" y2="6"/><line x1="3" y1="12" x2="21" y2="12"/><line x1="3" y1="18" x2="21" y2="18"/></svg>
+    </button>
+  </div>
+
+  <div class="mobile-menu" id="mobileMenu">
+    <div class="wrap">
+      <a href="#about">Об экскурсии</a>
+      <a href="#route">Маршрут</a>
+      <a href="#tastes">Вкус Абхазии</a>
+      <a href="#optional">По желанию</a>
+      <a href="#prices">Стоимость и калькулятор</a>
+      <a href="#faq">Частые вопросы</a>
+      <a href="#reviews">Отзывы</a>
+      <a href="#booking" class="mobile-cta">Оставить заявку</a>
+    </div>
+  </div>
+</header>
+
+<main id="top">
+  <!-- HERO -->
+  <section class="hero" style="border-bottom:none">
+    <img class="hero-bg" src="images/hero-ritsa.jpg" alt="Панорамный вид на озеро Рица и горы Абхазии">
+    <div class="hero-scrim" aria-hidden="true"></div>
+    <div class="wrap hero-content">
+      <div class="kicker">Большое путешествие по солнечной Абхазии</div>
+      <h1>Золотое кольцо Абхазии</h1>
+      <p class="hero-lead">Морское дыхание Гагры, бирюза Голубого озера, горные ущелья, легендарная Рица и загадочный Новый Афон — насыщенное путешествие, в котором красота природы встречается с гостеприимством Абхазии.</p>
+      <div class="hero-actions">
+        <a href="#prices" class="btn btn-gold">Рассчитать стоимость</a>
+        <a href="#route" class="btn btn-outline-light">Смотреть маршрут</a>
+      </div>
+      <div class="hero-meta">
+        <span class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><polyline points="12 6 12 12 16 14"/></svg>
+          Выезд ~05:30 · возвращение ~21:00
+        </span>
+        <span class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M5 17h14v-5H5v5Z"/><path d="M3 12V7a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2v5"/><circle cx="7.5" cy="17" r="2"/><circle cx="16.5" cy="17" r="2"/></svg>
+          Mercedes-Benz · 20 мест
+        </span>
+        <span class="pill">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="4" width="18" height="18" rx="2"/><line x1="16" y1="2" x2="16" y2="6"/><line x1="8" y1="2" x2="8" y2="6"/><line x1="3" y1="10" x2="21" y2="10"/></svg>
+          Около 15,5 часов · круглый год
+        </span>
+      </div>
+    </div>
+  </section>
+
+  <!-- HIGHLIGHTS -->
+  <div class="highlights-bar">
+    <div class="wrap highlights-grid">
+      <div class="hl-item">
+        <span class="hl-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+        </span>
+        <div>
+          <strong>Сбор включён</strong>
+          <span>Экосбор 1 000 ₽ уже входит во взрослый тариф</span>
+        </div>
+      </div>
+      <div class="hl-item">
+        <span class="hl-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M17 21v-2a4 4 0 0 0-4-4H5a4 4 0 0 0-4 4v2"/><circle cx="9" cy="7" r="4"/><path d="M23 21v-2a4 4 0 0 0-3-3.87"/><path d="M16 3.13a4 4 0 0 1 0 7.75"/></svg>
+        </span>
+        <div>
+          <strong>Комфортный транспорт</strong>
+          <span>Микроавтобус Mercedes-Benz на 20 мест с гидом</span>
+        </div>
+      </div>
+      <div class="hl-item">
+        <span class="hl-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M8 22h8"/><path d="M7 10h10"/><path d="M12 15v7"/><path d="M12 15a5 5 0 0 0 5-5c0-2-.5-4-2-8H9c-1.5 4-2 6-2 8a5 5 0 0 0 5 5Z"/></svg>
+        </span>
+        <div>
+          <strong>Завтрак и дегустации</strong>
+          <span>Лёгкий завтрак, вино, сыры, мёд и мясные деликатесы</span>
+        </div>
+      </div>
+      <div class="hl-item">
+        <span class="hl-icon" aria-hidden="true">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><path d="m12 6 0 6 4 2"/></svg>
+        </span>
+        <div>
+          <strong>Всё главное за 1 день</strong>
+          <span>От побережья Гагры до Рицы и Нового Афона</span>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ABOUT -->
+  <section id="about">
+    <div class="wrap about-grid">
+      <div>
+        <div class="eyebrow">Путешествие на целый день</div>
+        <h2>Абхазия — страна гор, озёр и гостеприимства</h2>
+        <p class="lead">За один день вы увидите самые узнаваемые места Абхазии: курортную Гагру, живописное Бзыбское ущелье, Голубое озеро, величественный Юпшарский каньон, озеро Рица и Новый Афон с его духовными и природными достопримечательностями.</p>
+        <p style="color:#43534b;margin:0 0 12px">Путешествие проходит на комфортабельном микроавтобусе Mercedes-Benz на 20 мест в сопровождении гида. По дороге вас ждут красивые остановки, интересные истории, дегустации местных продуктов и лёгкий завтрак.</p>
+        <div class="note">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+          <div><b>Важно:</b> выезд ориентировочно в 05:30, возвращение — около 21:00. Время в пути и порядок посещения объектов могут корректироваться в зависимости от дорожной обстановки, погоды и прохождения границы.</div>
+        </div>
+      </div>
+
+      <aside class="timeline-card" aria-label="Последовательность маршрута">
+        <h3>Ритм маршрута</h3>
+        <ol class="day-list">
+          <li><b>Около 05:30 — Выезд</b>Старт путешествия на Mercedes-Benz, по пути — лёгкий завтрак и рассказы гида.</li>
+          <li><b>Гагра</b>Знаменитый курорт, где зелёные склоны встречаются с Чёрным морем. По желанию — заезд на дачу Сталина.</li>
+          <li><b>Бзыбское ущелье и Голубое озеро</b>Живописная дорога вдоль реки, остановка у яркого карстового озера и обед в кафе (за доп. плату).</li>
+          <li><b>Юпшарский каньон и озеро Рица</b>Отвесные скалы «Каменного мешка» и прогулка у озера Рица (примерно 40–50 минут).</li>
+          <li><b>Новый Афон</b>Отдельные остановки у Новоафонского мужского монастыря и, по желанию, в Новоафонских пещерах.</li>
+          <li><b>Около 21:00 — Возвращение</b>Наполненные впечатлениями, возвращаемся обратно.</li>
+        </ol>
+      </aside>
+    </div>
+  </section>
+
+  <!-- ROUTE -->
+  <section id="route" class="section-alt">
+    <div class="wrap">
+      <div class="eyebrow">От побережья к горным вершинам</div>
+      <h2>Маршрут путешествия</h2>
+      <p class="lead">Нажмите на любую фотографию, чтобы открыть её в полном размере.</p>
+
+      <div class="route-grid">
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="0" role="button" tabindex="0" aria-label="Открыть фото: Гагра">
+            <img src="images/gagra.jpg" alt="Знаменитая колоннада и побережье Гагры в Абхазии" loading="lazy">
+            <span class="step-badge">01 · Побережье</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Гагра</h3>
+            <p>Знакомство со знаменитым абхазским курортом, где горы встречаются с Чёрным морем.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="1" role="button" tabindex="0" aria-label="Открыть фото: Бзыбское ущелье">
+            <img src="images/bzyb-gorge.jpg" alt="Бзыбское ущелье и горная река в Абхазии" loading="lazy">
+            <span class="step-badge">02 · Ущелье</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Бзыбское ущелье</h3>
+            <p>Живописная дорога среди горных склонов и бурной реки. Здесь же предусмотрен обед в кафе за дополнительную плату.</p>
+            <div class="card-meta"><span class="tag tag-gold">Обед в кафе (доп. плата)</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="2" role="button" tabindex="0" aria-label="Открыть фото: Голубое озеро">
+            <img src="images/blue-lake.jpg" alt="Голубое озеро в окружении скал и зелени" loading="lazy">
+            <span class="step-badge">03 · Карстовое озеро</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Голубое озеро</h3>
+            <p>Небольшое горное озеро, известное своим необычным насыщенным голубым оттенком.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="3" role="button" tabindex="0" aria-label="Открыть фото: Юпшарский каньон">
+            <img src="images/yupshara-canyon.jpg" alt="Юпшарский каньон с высокими отвесными скалами" loading="lazy">
+            <span class="step-badge">04 · Каньон</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Юпшарский каньон</h3>
+            <p>Знаменитые высокие скальные стены и одна из самых впечатляющих горных дорог Абхазии.</p>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="4" role="button" tabindex="0" aria-label="Открыть фото: Озеро Рица">
+            <img src="images/lake-ritsa.jpg" alt="Деревянный пирс и лодки на изумрудном озере Рица" loading="lazy">
+            <span class="step-badge">05 · Главная жемчужина</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Озеро Рица</h3>
+            <p>Жемчужина Абхазии среди гор и лесов. На прогулку и фото у воды отводится примерно 40–50 минут.</p>
+            <div class="card-meta"><span class="tag">Остановка ~40–50 мин</span></div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="5" role="button" tabindex="0" aria-label="Открыть фото: Новый Афон">
+            <img src="images/new-athos.jpg" alt="Вид на Новый Афон, кипарисы, пруд и морское побережье" loading="lazy">
+            <span class="step-badge">06 · Новый Афон</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Новый Афон</h3>
+            <p>Знакомство с одним из самых атмосферных уголков Абхазии. На посещение монастыря и пещер предусмотрены отдельные остановки.</p>
+          </div>
+        </article>
+      </div>
+
+      <div class="two-col">
+        <article class="feature-panel">
+          <div class="photo-wrap" data-lb-index="6" role="button" tabindex="0" aria-label="Открыть фото: Новоафонский мужской монастырь">
+            <img src="images/new-athos-monastery.jpg" alt="Новоафонский мужской монастырь среди кипарисов" loading="lazy">
+            <span class="step-badge">Отдельная остановка</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="feature-body">
+            <h3>Новоафонский мужской монастырь</h3>
+            <p>Знаменитая духовная и архитектурная достопримечательность Нового Афона. Посещение монастыря — отдельная часть маршрута.</p>
+          </div>
+        </article>
+
+        <article class="feature-panel">
+          <div class="photo-wrap" data-lb-index="7" role="button" tabindex="0" aria-label="Открыть фото: Новоафонские пещеры">
+            <img src="images/new-athos-caves.jpg" alt="Подземный зал Новоафонской пещеры с подсветкой" loading="lazy">
+            <span class="step-badge">По желанию</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="feature-body">
+            <h3>Новоафонские пещеры</h3>
+            <p>Удивительный подземный мир с просторными залами и необычными природными образованиями. Посещение по желанию, за отдельную плату.</p>
+          </div>
+        </article>
+      </div>
+    </div>
+  </section>
+
+  <!-- TASTES -->
+  <section id="tastes">
+    <div class="wrap">
+      <div class="eyebrow">Гостеприимство и местные традиции</div>
+      <h2>Абхазия — это ещё и очень вкусно!</h2>
+      <p class="lead">В путешествии можно не только любоваться природой, но и познакомиться с местными вкусами.</p>
+      <div class="taste-grid">
+        <div class="taste-card">
+          <div class="taste-icon" aria-hidden="true">🍷</div>
+          <h3>Абхазское вино</h3>
+          <p>Дегустация местного вина и знакомство с винодельческими традициями региона.</p>
+        </div>
+        <div class="taste-card">
+          <div class="taste-icon" aria-hidden="true">🧀</div>
+          <h3>Сыры</h3>
+          <p>Дегустация местных сыров — знакомство с традиционными вкусами Абхазии.</p>
+        </div>
+        <div class="taste-card">
+          <div class="taste-icon" aria-hidden="true">🍯</div>
+          <h3>Мёд и мясо</h3>
+          <p>Дегустация ароматного мёда и мясных деликатесов, уже включённая в программу.</p>
+        </div>
+      </div>
+      <div class="note">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M3 2v7c0 1.1.9 2 2 2h4a2 2 0 0 0 2-2V2"/><path d="M7 2v20"/><path d="M21 15V2v0a5 5 0 0 0-5 5v6c0 1.1.9 2 2 2h3Zm0 0v7"/></svg>
+        <div><b>Питание:</b> лёгкий завтрак входит в стоимость экскурсии. Обед проходит в кафе в Бзыбском ущелье и оплачивается отдельно.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- OPTIONAL -->
+  <section id="optional" class="section-alt">
+    <div class="wrap">
+      <div class="eyebrow">Дополнительные впечатления</div>
+      <h2>Можно добавить по желанию</h2>
+      <p class="lead">Выберите дополнительные остановки — они сразу учтутся в калькуляторе стоимости ниже.</p>
+      <div class="two-col">
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="8" role="button" tabindex="0" aria-label="Открыть фото: Дача Сталина">
+            <img src="images/stalins-dacha.jpg" alt="Историческая дача Сталина в сосновом парке Абхазии" loading="lazy">
+            <span class="step-badge">Сразу за Гагрой</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Дача Сталина</h3>
+            <p>Посещение одной из дач Сталина в Абхазии — по желанию. Находится на участке маршрута сразу за Гагрой.</p>
+            <div class="optional-footer">
+              <span class="tag tag-gold">500 ₽ / чел.</span>
+              <button type="button" class="btn btn-soft" id="btnToggleDacha" data-addon="dacha">+ Добавить в расчёт</button>
+            </div>
+          </div>
+        </article>
+
+        <article class="card">
+          <div class="photo-wrap" data-lb-index="7" role="button" tabindex="0" aria-label="Открыть фото: Новоафонские пещеры">
+            <img src="images/new-athos-caves.jpg" alt="Новоафонские пещеры внутри" loading="lazy">
+            <span class="step-badge">В Новом Афоне</span>
+            <span class="zoom-hint" aria-hidden="true">
+              <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="11" cy="11" r="8"/><line x1="21" y1="21" x2="16.65" y2="16.65"/><line x1="11" y1="8" x2="11" y2="14"/><line x1="8" y1="11" x2="14" y2="11"/></svg>
+            </span>
+          </div>
+          <div class="card-body">
+            <h3>Новоафонские пещеры</h3>
+            <p>Посещение по желанию, отдельная остановка в Новом Афоне.</p>
+            <div class="optional-footer">
+              <div style="display:flex;gap:6px;flex-wrap:wrap">
+                <span class="tag tag-gold">Взрослый — 1 000 ₽</span>
+                <span class="tag">До 12 лет — 500 ₽</span>
+              </div>
+              <button type="button" class="btn btn-soft" id="btnToggleCave" data-addon="cave">+ Добавить в расчёт</button>
+            </div>
+          </div>
+        </article>
+      </div>
+      <div class="note">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="12" y1="8" x2="12" y2="12"/><line x1="12" y1="16" x2="12.01" y2="16"/></svg>
+        <div>Дополнительные посещения оплачиваются отдельно и не входят в базовую стоимость экскурсии. Возможность и порядок посещения уточняются у гида в день поездки.</div>
+      </div>
+    </div>
+  </section>
+
+  <!-- PRICES & CALCULATOR -->
+  <section id="prices">
+    <div class="wrap">
+      <div class="eyebrow">Стоимость и условия</div>
+      <h2>Стоимость экскурсии</h2>
+      <p class="lead">Прозрачные тарифы без скрытых доплат — посчитайте итоговую сумму для вашей компании прямо здесь.</p>
+
+      <div class="pricing-layout">
+        <div>
+          <div class="price-table-wrap">
+            <table>
+              <thead>
+                <tr><th>Категория</th><th class="price-col">Стоимость</th></tr>
+              </thead>
+              <tbody>
+                <tr><td>Взрослый</td><td class="price-cell">2 900 ₽</td></tr>
+                <tr><td>Дети от 8 до 12 лет</td><td class="price-cell">2 500 ₽</td></tr>
+                <tr><td>Дети до 7 лет с отдельным местом</td><td class="price-cell">2 300 ₽</td></tr>
+                <tr><td>Дети до 7 лет без предоставления места</td><td class="price-cell">Бесплатно</td></tr>
+              </tbody>
+            </table>
+          </div>
+          <div class="note">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><path d="M12 22s8-4 8-10V5l-8-3-8 3v7c0 6 8 10 8 10z"/></svg>
+            <div><b>Экологический сбор 1 000 ₽ уже включён во взрослую стоимость экскурсии.</b> Перед поездкой рекомендуем уточнить у организатора применимые условия для детских тарифов.</div>
+          </div>
+
+          <div class="included-grid">
+            <div class="list-panel">
+              <h3>Что включено</h3>
+              <ul class="clean-list">
+                <li><span class="list-icon ok">✓</span><span>Трансфер на Mercedes-Benz (20 мест).</span></li>
+                <li><span class="list-icon ok">✓</span><span>Полноценная экскурсионная программа с гидом.</span></li>
+                <li><span class="list-icon ok">✓</span><span>Посещение основных локаций маршрута.</span></li>
+                <li><span class="list-icon ok">✓</span><span>Дегустации вина, сыра, мяса и мёда.</span></li>
+                <li><span class="list-icon ok">✓</span><span>Лёгкий завтрак.</span></li>
+                <li><span class="list-icon ok">✓</span><span>Экологический сбор (1 000 ₽ включён во взрослый тариф).</span></li>
+              </ul>
+            </div>
+            <div class="list-panel">
+              <h3>Оплачивается отдельно</h3>
+              <ul class="clean-list">
+                <li><span class="list-icon extra">+</span><span>Обед в кафе в Бзыбском ущелье.</span></li>
+                <li><span class="list-icon extra">+</span><span>Новоафонские пещеры: взрослый — 1 000 ₽, дети до 12 лет — 500 ₽.</span></li>
+                <li><span class="list-icon extra">+</span><span>Дача Сталина — 500 ₽, посещение по желанию.</span></li>
+              </ul>
+            </div>
+          </div>
+        </div>
+
+        <div class="calc-card" id="calculator">
+          <h3>
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="4" y="2" width="16" height="20" rx="2"/><line x1="8" y1="6" x2="16" y2="6"/><line x1="8" y1="10" x2="8" y2="10.01"/><line x1="12" y1="10" x2="12" y2="10.01"/><line x1="16" y1="10" x2="16" y2="10.01"/><line x1="8" y1="14" x2="8" y2="14.01"/><line x1="12" y1="14" x2="12" y2="14.01"/><line x1="16" y1="14" x2="16" y2="14.01"/><line x1="8" y1="18" x2="12" y2="18"/><line x1="16" y1="18" x2="16" y2="18.01"/></svg>
+            Калькулятор поездки
+          </h3>
+          <p class="calc-sub">Расчёт ориентировочный и сразу переносится в форму заявки.</p>
+
+          <div class="counter-row">
+            <div class="counter-info"><strong>Взрослые</strong><span>2 900 ₽ (экосбор включён)</span></div>
+            <div class="stepper">
+              <button type="button" data-dec="adults" aria-label="Уменьшить количество взрослых">−</button>
+              <span id="cnt-adults">2</span>
+              <button type="button" data-inc="adults" aria-label="Увеличить количество взрослых">+</button>
+            </div>
+          </div>
+          <div class="counter-row">
+            <div class="counter-info"><strong>Дети 8–12 лет</strong><span>2 500 ₽ за ребёнка</span></div>
+            <div class="stepper">
+              <button type="button" data-dec="kids812" aria-label="Уменьшить количество детей 8-12 лет">−</button>
+              <span id="cnt-kids812">0</span>
+              <button type="button" data-inc="kids812" aria-label="Увеличить количество детей 8-12 лет">+</button>
+            </div>
+          </div>
+          <div class="counter-row">
+            <div class="counter-info"><strong>Дети до 7 лет (с местом)</strong><span>2 300 ₽ за ребёнка</span></div>
+            <div class="stepper">
+              <button type="button" data-dec="kidsSeat" aria-label="Уменьшить количество детей до 7 лет с местом">−</button>
+              <span id="cnt-kidsSeat">0</span>
+              <button type="button" data-inc="kidsSeat" aria-label="Увеличить количество детей до 7 лет с местом">+</button>
+            </div>
+          </div>
+          <div class="counter-row" style="border-bottom:none">
+            <div class="counter-info"><strong>Дети до 7 лет (без места)</strong><span>Бесплатно</span></div>
+            <div class="stepper">
+              <button type="button" data-dec="kidsFree" aria-label="Уменьшить количество детей до 7 лет без места">−</button>
+              <span id="cnt-kidsFree">0</span>
+              <button type="button" data-inc="kidsFree" aria-label="Увеличить количество детей до 7 лет без места">+</button>
+            </div>
+          </div>
+
+          <div class="addons-box">
+            <div class="addons-title">Дополнительные остановки</div>
+            <label class="check-row">
+              <input type="checkbox" id="chkDacha">
+              <span><b>Дача Сталина</b> — 500 ₽ / чел.<small>Считаем на всех участников, кроме малышей без места</small></span>
+            </label>
+            <label class="check-row">
+              <input type="checkbox" id="chkCave">
+              <span><b>Новоафонские пещеры</b><small>1 000 ₽ взрослым, 500 ₽ детям до 12 лет</small></span>
+            </label>
+          </div>
+
+          <div class="calc-total-box">
+            <div class="calc-total-row">
+              <span class="calc-total-label">Ориентировочно итого</span>
+              <span class="calc-total-value" id="calcTotal">5 800 ₽</span>
+            </div>
+            <div class="calc-breakdown" id="calcBreakdown">Экскурсия: 5 800 ₽ · Участников: 2</div>
+          </div>
+
+          <a href="#booking" class="btn btn-gold" id="applyCalcBtn">Перейти к заявке с этим расчётом</a>
+        </div>
+      </div>
+
+      <p class="small" style="margin-top:18px">Экскурсия проводится круглый год. Время выезда и возвращения ориентировочное. Условия и доступность отдельных объектов могут меняться в зависимости от сезона, погоды и организационных обстоятельств.</p>
+    </div>
+  </section>
+
+  <!-- FAQ -->
+  <section id="faq" class="section-alt">
+    <div class="wrap">
+      <div class="eyebrow">Полезно знать до выезда</div>
+      <h2>Частые вопросы</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Какие документы нужны для поездки?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Уточните актуальный перечень документов для пересечения границы у организатора при подтверждении заявки. Для детей важно заранее сообщить возраст и наличие необходимых документов.</div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Точное ли время выезда и возвращения?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Ориентировочный выезд — около 05:30, возвращение — около 21:00 (вся поездка занимает примерно 15,5 часов). Фактическое время зависит от дорожной обстановки, погоды и прохождения границы.</div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Что взять с собой в дорогу?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Удобную обувь для прогулок, лёгкую куртку или кофту (в горах и Новоафонских пещерах заметно прохладнее, чем у моря), воду, наличные на обед и дополнительные билеты, а также зарядку для телефона — фотографий будет много.</div></div>
+        </div>
+        <div class="faq-item">
+          <button type="button" class="faq-q" aria-expanded="false">
+            <span>Обязательно ли идти на дачу Сталина и в пещеры?</span>
+            <span class="faq-arrow" aria-hidden="true">▾</span>
+          </button>
+          <div class="faq-a"><div class="faq-a-inner">Нет, оба объекта посещаются строго по желанию и оплачиваются отдельно. Возможность и порядок посещения уточняются у гида в день поездки.</div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section id="reviews">
+    <div class="wrap">
+      <div class="eyebrow">Впечатления наших путешественников</div>
+      <h2>Истории, которые хочется пересматривать</h2>
+      <p class="lead">Здесь появятся реальные отзывы гостей и фотографии из поездок — с разрешения авторов.</p>
+      <div class="reviews-grid">
+        <div class="review-placeholder">
+          <h3>Отзывы туристов</h3>
+          <p>Карточки с впечатлениями путешественников, датой поездки и согласованными именами или инициалами.</p>
+        </div>
+        <div class="review-placeholder">
+          <h3>Фотографии гостей</h3>
+          <p>Живые моменты путешествия — озеро Рица, горные дороги, дегустации и Новый Афон.</p>
+        </div>
+        <div class="review-placeholder">
+          <h3>Поделиться впечатлением</h3>
+          <p>После запуска сайта сюда можно добавить ссылку на форму обратной связи, Telegram или карточку на картах.</p>
+        </div>
+      </div>
+      <p class="small" style="margin-top:16px">Раздел подготовлен как макет: реальные отзывы и фото гостей публикуются только с их согласия.</p>
+    </div>
+  </section>
+
+  <!-- BOOKING -->
+  <section id="booking" style="border-bottom:none">
+    <div class="wrap">
+      <div class="cta-box">
+        <div>
+          <div class="eyebrow" style="color:var(--gold-light)">Планируем путешествие</div>
+          <h2>Готовы открыть для себя Абхазию?</h2>
+          <p>Заполните форму — мы соберём готовую заявку со всеми деталями и дадим кнопки для мгновенной отправки в WhatsApp, Telegram или MAX.</p>
+          <p>После получения заявки организатор свяжется с вами, уточнит детали и подтвердит места в микроавтобусе.</p>
+          <div class="cta-summary-chip" id="bookingChip">Расчёт: 2 взр. · 5 800 ₽</div>
+          <div class="contact-pills" aria-label="Прямые контакты организатора">
+            <a class="contact-pill" href="tel:+79628854206">📞 +7 (962) 885-42-06</a>
+            <a class="contact-pill tg" href="https://t.me/LediMiledi83" target="_blank" rel="noopener noreferrer">Telegram · @LediMiledi83</a>
+            <a class="contact-pill wa" href="https://wa.me/79628854206" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+            <a class="contact-pill mx" href="https://max.ru/u/f9LHodD0cOLH_zSgNQQ6T9sN98DOFi2l3v9a5dtSjiJHIc8_H-Afih9R04k" target="_blank" rel="noopener noreferrer">MAX</a>
+          </div>
+        </div>
+
+        <form class="booking-form" id="bookingForm" novalidate>
+          <div class="form-row">
+            <div class="field">
+              <label for="fDate">Желаемая дата</label>
+              <input type="date" id="fDate" required>
+            </div>
+            <div class="field">
+              <label for="fName">Ваше имя</label>
+              <input type="text" id="fName" placeholder="Например, Анна" required>
+            </div>
+          </div>
+          <div class="field">
+            <label for="fPhone">Телефон для связи</label>
+            <input type="tel" id="fPhone" placeholder="+7 (___) ___-__-__" required>
+          </div>
+          <div class="field">
+            <label for="fComment">Возраст детей или комментарий</label>
+            <textarea id="fComment" placeholder="Укажите возраст детей, место посадки или вопросы по экскурсии"></textarea>
+          </div>
+          <button type="submit" class="btn btn-forest">Сформировать заявку</button>
+          <div class="form-note">После нажатия откроется выбор мессенджера (WhatsApp, Telegram или MAX) с готовым текстом заявки.</div>
+        </form>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer>
+  <div class="wrap footer-inner">
+    <div>
+      <div class="footer-brand">ВКУС ПУТЕШЕСТВИЙ</div>
+      <div style="margin-top:6px;max-width:520px">Экскурсия «Золотое кольцо Абхазии». Запись и вопросы по телефону и в мессенджерах.</div>
+      <div style="margin-top:10px;display:flex;flex-wrap:wrap;gap:14px;font-size:13.5px">
+        <a href="tel:+79628854206" style="color:var(--gold-light);text-decoration:none;font-weight:700">+7 (962) 885-42-06</a>
+        <a href="https://t.me/LediMiledi83" target="_blank" rel="noopener noreferrer" style="color:rgba(241,219,178,.88);text-decoration:none">Telegram @LediMiledi83</a>
+        <a href="https://wa.me/79628854206" target="_blank" rel="noopener noreferrer" style="color:rgba(241,219,178,.88);text-decoration:none">WhatsApp</a>
+        <a href="https://max.ru/u/f9LHodD0cOLH_zSgNQQ6T9sN98DOFi2l3v9a5dtSjiJHIc8_H-Afih9R04k" target="_blank" rel="noopener noreferrer" style="color:rgba(241,219,178,.88);text-decoration:none">MAX</a>
+      </div>
+    </div>
+    <div class="footer-links">
+      <a href="#route">Маршрут</a>
+      <a href="#prices">Стоимость</a>
+      <a href="#faq">Вопросы</a>
+      <a href="#booking">Заявка</a>
+    </div>
+  </div>
+</footer>
+
+<!-- LIGHTBOX -->
+<div class="modal-backdrop" id="lightbox" role="dialog" aria-modal="true" aria-label="Просмотр фотографии">
+  <div class="lightbox-content">
+    <button type="button" class="modal-close" id="lbClose" aria-label="Закрыть">×</button>
+    <button type="button" class="lb-nav lb-prev" id="lbPrev" aria-label="Предыдущее фото">‹</button>
+    <button type="button" class="lb-nav lb-next" id="lbNext" aria-label="Следующее фото">›</button>
+    <img class="lightbox-img" id="lbImg" src="" alt="">
+    <div class="lightbox-caption">
+      <div>
+        <strong id="lbTitle"></strong>
+        <span id="lbDesc" style="display:block;margin-top:2px"></span>
+      </div>
+      <span id="lbCounter"></span>
+    </div>
+  </div>
+</div>
+
+<!-- CONFIRMATION MODAL -->
+<div class="modal-backdrop" id="confirmModal" role="dialog" aria-modal="true" aria-label="Готовая заявка">
+  <div class="confirm-box">
+    <button type="button" class="modal-close" id="cmClose" aria-label="Закрыть" style="background:var(--cream);color:var(--forest)">×</button>
+    <h3>Заявка сформирована</h3>
+    <p class="small" style="margin:0">Выберите удобный мессенджер — текст заявки подставится или скопируется автоматически.</p>
+    <pre class="summary-pre" id="summaryPre"></pre>
+    <div class="confirm-actions">
+      <a class="btn btn-wa" id="sendWaBtn" href="https://wa.me/79628854206" target="_blank" rel="noopener noreferrer">Отправить в WhatsApp</a>
+      <a class="btn btn-tg" id="sendTgBtn" href="https://t.me/LediMiledi83" target="_blank" rel="noopener noreferrer">Открыть Telegram</a>
+      <a class="btn btn-max" id="sendMaxBtn" href="https://max.ru/u/f9LHodD0cOLH_zSgNQQ6T9sN98DOFi2l3v9a5dtSjiJHIc8_H-Afih9R04k" target="_blank" rel="noopener noreferrer">Открыть MAX</a>
+      <button type="button" class="btn btn-soft" id="copySummaryBtn">Скопировать текст заявки</button>
+      <button type="button" class="btn btn-soft" id="cmDoneBtn">Закрыть</button>
+    </div>
+  </div>
+</div>
+
+<button type="button" class="to-top" id="toTopBtn" aria-label="Наверх">↑</button>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(function(){
+  const PRICES = {
+    adults: 2900,
+    kids812: 2500,
+    kidsSeat: 2300,
+    kidsFree: 0,
+    dacha: 500,
+    caveAdult: 1000,
+    caveKid: 500
+  };
+
+  const state = {
+    adults: 2,
+    kids812: 0,
+    kidsSeat: 0,
+    kidsFree: 0,
+    dacha: false,
+    cave: false
+  };
+
+  const GALLERY_META = [
+    { title: "Гагра", desc: "Знаменитый абхазский курорт, где горы встречаются с Чёрным морем." },
+    { title: "Бзыбское ущелье", desc: "Живописная дорога среди горных склонов и бурной реки. Обед в кафе за доп. плату." },
+    { title: "Голубое озеро", desc: "Карстовое горное озеро с необычным насыщенным бирюзово-голубым оттенком." },
+    { title: "Юпшарский каньон", desc: "Высокие скальные стены и одна из самых впечатляющих горных дорог Абхазии." },
+    { title: "Озеро Рица", desc: "Жемчужина Абхазии среди гор и лесов. Остановка примерно 40–50 минут." },
+    { title: "Новый Афон", desc: "Один из самых известных и атмосферных уголков побережья Абхазии." },
+    { title: "Новоафонский мужской монастырь", desc: "Духовная и архитектурная жемчужина Нового Афона." },
+    { title: "Новоафонские пещеры", desc: "Просторные подземные залы с подсветкой. По желанию: взрослый 1 000 ₽, дети до 12 лет 500 ₽." },
+    { title: "Дача Сталина", desc: "Находится сразу за Гагрой. Посещение по желанию — 500 ₽." }
+  ];
+  const GALLERY = GALLERY_META.map((meta, i) => {
+    const el = document.querySelector(`[data-lb-index="${i}"] img`);
+    return { src: el ? el.src : "", title: meta.title, desc: meta.desc };
+  });
+
+  const fmt = n => n.toString().replace(/\B(?=(\d{3})+(?!\d))/g, " ") + " ₽";
+
+  function showToast(msg){
+    const t = document.getElementById("toast");
+    t.textContent = msg;
+    t.classList.add("show");
+    clearTimeout(showToast._timer);
+    showToast._timer = setTimeout(() => t.classList.remove("show"), 2600);
+  }
+
+  function updateCalc(){
+    document.getElementById("cnt-adults").textContent = state.adults;
+    document.getElementById("cnt-kids812").textContent = state.kids812;
+    document.getElementById("cnt-kidsSeat").textContent = state.kidsSeat;
+    document.getElementById("cnt-kidsFree").textContent = state.kidsFree;
+
+    document.getElementById("chkDacha").checked = state.dacha;
+    document.getElementById("chkCave").checked = state.cave;
+
+    const btnDacha = document.getElementById("btnToggleDacha");
+    const btnCave = document.getElementById("btnToggleCave");
+    if(btnDacha){
+      btnDacha.classList.toggle("active", state.dacha);
+      btnDacha.textContent = state.dacha ? "✓ В расчёте" : "+ Добавить в расчёт";
+    }
+    if(btnCave){
+      btnCave.classList.toggle("active", state.cave);
+      btnCave.textContent = state.cave ? "✓ В расчёте" : "+ Добавить в расчёт";
+    }
+
+    const baseTotal = state.adults * PRICES.adults + state.kids812 * PRICES.kids812 + state.kidsSeat * PRICES.kidsSeat;
+    const paidPeople = state.adults + state.kids812 + state.kidsSeat;
+    const kidsUnder12 = state.kids812 + state.kidsSeat;
+    const dachaTotal = state.dacha ? paidPeople * PRICES.dacha : 0;
+    const caveTotal = state.cave ? (state.adults * PRICES.caveAdult + kidsUnder12 * PRICES.caveKid) : 0;
+    const total = baseTotal + dachaTotal + caveTotal;
+    const peopleCount = paidPeople + state.kidsFree;
+
+    document.getElementById("calcTotal").textContent = fmt(total);
+
+    const parts = [`Экскурсия: ${fmt(baseTotal)}`];
+    if(state.dacha) parts.push(`Дача Сталина: ${fmt(dachaTotal)}`);
+    if(state.cave) parts.push(`Пещеры: ${fmt(caveTotal)}`);
+    parts.push(`Участников: ${peopleCount}`);
+    document.getElementById("calcBreakdown").textContent = parts.join(" · ");
+
+    const chipParts = [];
+    if(state.adults) chipParts.push(`${state.adults} взр.`);
+    if(state.kids812) chipParts.push(`${state.kids812} дет. (8–12)`);
+    if(state.kidsSeat) chipParts.push(`${state.kidsSeat} дет. (до 7 с местом)`);
+    if(state.kidsFree) chipParts.push(`${state.kidsFree} малыш без места`);
+    const summaryLabel = chipParts.length ? chipParts.join(", ") : "Участники не выбраны";
+    document.getElementById("bookingChip").textContent = `Расчёт: ${summaryLabel} · ${fmt(total)}`;
+
+    return { baseTotal, dachaTotal, caveTotal, total, peopleCount, summaryLabel };
+  }
+
+  document.querySelectorAll("[data-inc]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const k = btn.getAttribute("data-inc");
+      if(state[k] < 20){ state[k]++; updateCalc(); }
+    });
+  });
+  document.querySelectorAll("[data-dec]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const k = btn.getAttribute("data-dec");
+      const min = (k === "adults") ? 0 : 0;
+      if(state[k] > min){ state[k]--; updateCalc(); }
+    });
+  });
+
+  document.getElementById("chkDacha").addEventListener("change", e => {
+    state.dacha = e.target.checked;
+    updateCalc();
+  });
+  document.getElementById("chkCave").addEventListener("change", e => {
+    state.cave = e.target.checked;
+    updateCalc();
+  });
+
+  document.querySelectorAll("[data-addon]").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const key = btn.getAttribute("data-addon");
+      state[key] = !state[key];
+      updateCalc();
+      showToast(state[key] ? "Добавлено в расчёт стоимости" : "Убрано из расчёта");
+    });
+  });
+
+  updateCalc();
+
+  // Header scroll & back to top & active nav
+  const header = document.getElementById("siteHeader");
+  const toTop = document.getElementById("toTopBtn");
+  const navLinks = Array.from(document.querySelectorAll(".desktop-nav a"));
+  const sections = navLinks.map(a => document.querySelector(a.getAttribute("href"))).filter(Boolean);
+
+  window.addEventListener("scroll", () => {
+    const y = window.scrollY;
+    header.classList.toggle("scrolled", y > 24);
+    toTop.classList.toggle("show", y > 480);
+
+    let current = "";
+    for(const sec of sections){
+      if(sec.getBoundingClientRect().top <= 140) current = sec.id;
+    }
+    navLinks.forEach(a => a.classList.toggle("active", a.getAttribute("href") === "#" + current));
+  }, { passive: true });
+
+  toTop.addEventListener("click", () => window.scrollTo({ top: 0, behavior: "smooth" }));
+
+  // Mobile menu
+  const burgerBtn = document.getElementById("burgerBtn");
+  const mobileMenu = document.getElementById("mobileMenu");
+  burgerBtn.addEventListener("click", () => {
+    const open = mobileMenu.classList.toggle("open");
+    burgerBtn.setAttribute("aria-expanded", open ? "true" : "false");
+  });
+  mobileMenu.querySelectorAll("a").forEach(a => {
+    a.addEventListener("click", () => {
+      mobileMenu.classList.remove("open");
+      burgerBtn.setAttribute("aria-expanded", "false");
+    });
+  });
+
+  // FAQ accordion
+  document.querySelectorAll(".faq-q").forEach(btn => {
+    btn.addEventListener("click", () => {
+      const item = btn.closest(".faq-item");
+      const panel = item.querySelector(".faq-a");
+      const isOpen = item.classList.toggle("open");
+      btn.setAttribute("aria-expanded", isOpen ? "true" : "false");
+      panel.style.maxHeight = isOpen ? panel.scrollHeight + "px" : "0px";
+    });
+  });
+
+  // Lightbox
+  const lb = document.getElementById("lightbox");
+  const lbImg = document.getElementById("lbImg");
+  const lbTitle = document.getElementById("lbTitle");
+  const lbDesc = document.getElementById("lbDesc");
+  const lbCounter = document.getElementById("lbCounter");
+  let lbIndex = 0;
+
+  function renderLightbox(idx){
+    lbIndex = (idx + GALLERY.length) % GALLERY.length;
+    const item = GALLERY[lbIndex];
+    lbImg.src = item.src;
+    lbImg.alt = item.title;
+    lbTitle.textContent = item.title;
+    lbDesc.textContent = item.desc;
+    lbCounter.textContent = `${lbIndex + 1} / ${GALLERY.length}`;
+  }
+
+  function openLightbox(idx){
+    renderLightbox(idx);
+    lb.classList.add("open");
+    document.body.style.overflow = "hidden";
+  }
+
+  function closeLightbox(){
+    lb.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.querySelectorAll("[data-lb-index]").forEach(el => {
+    el.addEventListener("click", () => openLightbox(parseInt(el.getAttribute("data-lb-index"), 10)));
+    el.addEventListener("keydown", e => {
+      if(e.key === "Enter" || e.key === " "){
+        e.preventDefault();
+        openLightbox(parseInt(el.getAttribute("data-lb-index"), 10));
+      }
+    });
+  });
+  document.getElementById("lbClose").addEventListener("click", closeLightbox);
+  document.getElementById("lbPrev").addEventListener("click", () => renderLightbox(lbIndex - 1));
+  document.getElementById("lbNext").addEventListener("click", () => renderLightbox(lbIndex + 1));
+  lb.addEventListener("click", e => { if(e.target === lb) closeLightbox(); });
+
+  // Booking form & confirmation modal
+  const confirmModal = document.getElementById("confirmModal");
+  const summaryPre = document.getElementById("summaryPre");
+
+  const fDate = document.getElementById("fDate");
+  try {
+    const today = new Date();
+    today.setDate(today.getDate() + 1);
+    fDate.min = today.toISOString().split("T")[0];
+  } catch(_){}
+
+  function closeConfirm(){
+    confirmModal.classList.remove("open");
+    document.body.style.overflow = "";
+  }
+
+  document.getElementById("bookingForm").addEventListener("submit", e => {
+    e.preventDefault();
+    const dateVal = fDate.value.trim();
+    const nameVal = document.getElementById("fName").value.trim();
+    const phoneVal = document.getElementById("fPhone").value.trim();
+    const commentVal = document.getElementById("fComment").value.trim();
+
+    if(!dateVal || !nameVal || !phoneVal){
+      showToast("Пожалуйста, заполните дату, имя и телефон");
+      return;
+    }
+
+    const calc = updateCalc();
+    if(calc.peopleCount === 0){
+      showToast("Добавьте хотя бы одного участника в калькуляторе");
+      document.getElementById("calculator").scrollIntoView({ behavior: "smooth" });
+      return;
+    }
+
+    const addons = [];
+    if(state.dacha) addons.push("Дача Сталина");
+    if(state.cave) addons.push("Новоафонские пещеры");
+
+    const lines = [
+      "Заявка на экскурсию «Золотое кольцо Абхазии»",
+      "----------------------------------------",
+      `Дата: ${dateVal}`,
+      `Имя: ${nameVal}`,
+      `Телефон: ${phoneVal}`,
+      `Участники: ${calc.summaryLabel}`,
+      `Дополнительно: ${addons.length ? addons.join(", ") : "без доп. остановок"}`,
+      `Ориентировочная стоимость: ${fmt(calc.total)}`,
+      commentVal ? `Комментарий: ${commentVal}` : null
+    ].filter(Boolean);
+
+    const msgText = lines.join("\n");
+    const encoded = encodeURIComponent(msgText);
+    summaryPre.textContent = msgText;
+    document.getElementById("sendWaBtn").href = "https://wa.me/79628854206?text=" + encoded;
+    document.getElementById("sendTgBtn").href = "https://t.me/LediMiledi83?text=" + encoded;
+    confirmModal.classList.add("open");
+    document.body.style.overflow = "hidden";
+  });
+
+  document.getElementById("cmClose").addEventListener("click", closeConfirm);
+  document.getElementById("cmDoneBtn").addEventListener("click", closeConfirm);
+  confirmModal.addEventListener("click", e => { if(e.target === confirmModal) closeConfirm(); });
+
+  function copyTextQuiet(text, msg){
+    if(navigator.clipboard && navigator.clipboard.writeText){
+      navigator.clipboard.writeText(text).then(() => showToast(msg)).catch(() => fallbackCopy(text, msg));
+    } else {
+      fallbackCopy(text, msg);
+    }
+  }
+  document.getElementById("copySummaryBtn").addEventListener("click", () => {
+    copyTextQuiet(summaryPre.textContent, "Текст заявки скопирован");
+  });
+  document.getElementById("sendMaxBtn").addEventListener("click", () => {
+    copyTextQuiet(summaryPre.textContent, "Текст скопирован — вставьте его в чат MAX");
+  });
+
+  function fallbackCopy(text, msg){
+    const ta = document.createElement("textarea");
+    ta.value = text;
+    ta.style.position = "fixed";
+    ta.style.opacity = "0";
+    document.body.appendChild(ta);
+    ta.select();
+    try {
+      document.execCommand("copy");
+      showToast(msg || "Текст заявки скопирован");
+    } catch(_){
+      showToast("Не удалось скопировать автоматически");
+    }
+    document.body.removeChild(ta);
+  }
+
+  document.addEventListener("keydown", e => {
+    if(lb.classList.contains("open")){
+      if(e.key === "Escape") closeLightbox();
+      if(e.key === "ArrowLeft") renderLightbox(lbIndex - 1);
+      if(e.key === "ArrowRight") renderLightbox(lbIndex + 1);
+    } else if(confirmModal.classList.contains("open") && e.key === "Escape"){
+      closeConfirm();
+    }
+  });
+})();
+</script>
+</body>
+</html>
